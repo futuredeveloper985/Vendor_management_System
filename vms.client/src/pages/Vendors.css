@@ -1,0 +1,13 @@
+.vendors-page {
+    align-items:center;
+}
+
+    .vendors-page h1 {
+        margin-bottom: 30px;
+        padding-top: 2%;
+        padding-left: 2%;
+        background: #1daa61c7;
+        border-radius: 3px;
+        block-size: 80px;
+        font-family: "Gill Sans", sans-serif;
+    }

@@ -1,0 +1,260 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VMS\\VMS.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B47BACB8-6B39-4CC5-8D46-0F5C60AB5A5B}|VMS.Api\\VMS.Api.csproj|d:\\vms\\vms.api\\vms.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B47BACB8-6B39-4CC5-8D46-0F5C60AB5A5B}|VMS.Api\\VMS.Api.csproj|solutionrelative:vms.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B47BACB8-6B39-4CC5-8D46-0F5C60AB5A5B}|VMS.Api\\VMS.Api.csproj|d:\\vms\\vms.api\\vms.api\\controllers\\vendorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B47BACB8-6B39-4CC5-8D46-0F5C60AB5A5B}|VMS.Api\\VMS.Api.csproj|solutionrelative:vms.api\\controllers\\vendorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B47BACB8-6B39-4CC5-8D46-0F5C60AB5A5B}|VMS.Api\\VMS.Api.csproj|d:\\vms\\vms.api\\vms.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B47BACB8-6B39-4CC5-8D46-0F5C60AB5A5B}|VMS.Api\\VMS.Api.csproj|solutionrelative:vms.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B47BACB8-6B39-4CC5-8D46-0F5C60AB5A5B}|VMS.Api\\VMS.Api.csproj|d:\\vms\\vms.api\\vms.api\\dtos\\vendorreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B47BACB8-6B39-4CC5-8D46-0F5C60AB5A5B}|VMS.Api\\VMS.Api.csproj|solutionrelative:vms.api\\dtos\\vendorreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B47BACB8-6B39-4CC5-8D46-0F5C60AB5A5B}|VMS.Api\\VMS.Api.csproj|d:\\vms\\vms.api\\vms.api\\dtos\\vendorcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B47BACB8-6B39-4CC5-8D46-0F5C60AB5A5B}|VMS.Api\\VMS.Api.csproj|solutionrelative:vms.api\\dtos\\vendorcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B47BACB8-6B39-4CC5-8D46-0F5C60AB5A5B}|VMS.Api\\VMS.Api.csproj|d:\\vms\\vms.api\\vms.api\\dtos\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B47BACB8-6B39-4CC5-8D46-0F5C60AB5A5B}|VMS.Api\\VMS.Api.csproj|solutionrelative:vms.api\\dtos\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B47BACB8-6B39-4CC5-8D46-0F5C60AB5A5B}|VMS.Api\\VMS.Api.csproj|d:\\vms\\vms.api\\vms.api\\models\\vendor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B47BACB8-6B39-4CC5-8D46-0F5C60AB5A5B}|VMS.Api\\VMS.Api.csproj|solutionrelative:vms.api\\models\\vendor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B47BACB8-6B39-4CC5-8D46-0F5C60AB5A5B}|VMS.Api\\VMS.Api.csproj|d:\\vms\\vms.api\\vms.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B47BACB8-6B39-4CC5-8D46-0F5C60AB5A5B}|VMS.Api\\VMS.Api.csproj|solutionrelative:vms.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B47BACB8-6B39-4CC5-8D46-0F5C60AB5A5B}|VMS.Api\\VMS.Api.csproj|d:\\vms\\vms.api\\vms.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B47BACB8-6B39-4CC5-8D46-0F5C60AB5A5B}|VMS.Api\\VMS.Api.csproj|solutionrelative:vms.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B47BACB8-6B39-4CC5-8D46-0F5C60AB5A5B}|VMS.Api\\VMS.Api.csproj|d:\\vms\\vms.api\\vms.api\\migrations\\20260126104638_addvendortable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B47BACB8-6B39-4CC5-8D46-0F5C60AB5A5B}|VMS.Api\\VMS.Api.csproj|solutionrelative:vms.api\\migrations\\20260126104638_addvendortable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{648D0D2B-6EA5-C0A1-A924-97DBC06A3AFE}|..\\VMS.Client\\vms.client.esproj|d:\\vms\\vms.client\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B47BACB8-6B39-4CC5-8D46-0F5C60AB5A5B}|VMS.Api\\VMS.Api.csproj|d:\\vms\\vms.api\\vms.api\\vms.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B47BACB8-6B39-4CC5-8D46-0F5C60AB5A5B}|VMS.Api\\VMS.Api.csproj|solutionrelative:vms.api\\vms.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B47BACB8-6B39-4CC5-8D46-0F5C60AB5A5B}|VMS.Api\\VMS.Api.csproj|d:\\vms\\vms.api\\vms.api\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B47BACB8-6B39-4CC5-8D46-0F5C60AB5A5B}|VMS.Api\\VMS.Api.csproj|solutionrelative:vms.api\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B47BACB8-6B39-4CC5-8D46-0F5C60AB5A5B}|VMS.Api\\VMS.Api.csproj|d:\\vms\\vms.api\\vms.api\\services\\passwordservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B47BACB8-6B39-4CC5-8D46-0F5C60AB5A5B}|VMS.Api\\VMS.Api.csproj|solutionrelative:vms.api\\services\\passwordservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B47BACB8-6B39-4CC5-8D46-0F5C60AB5A5B}|VMS.Api\\VMS.Api.csproj|d:\\vms\\vms.api\\vms.api\\migrations\\20260124205904_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B47BACB8-6B39-4CC5-8D46-0F5C60AB5A5B}|VMS.Api\\VMS.Api.csproj|solutionrelative:vms.api\\migrations\\20260124205904_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "VendorReadDto.cs",
+              "DocumentMoniker": "D:\\VMS\\VMS.Api\\VMS.Api\\DTOs\\VendorReadDto.cs",
+              "RelativeDocumentMoniker": "VMS.Api\\DTOs\\VendorReadDto.cs",
+              "ToolTip": "D:\\VMS\\VMS.Api\\VMS.Api\\DTOs\\VendorReadDto.cs",
+              "RelativeToolTip": "VMS.Api\\DTOs\\VendorReadDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T10:44:20.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\VMS\\VMS.Api\\VMS.Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "VMS.Api\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\VMS\\VMS.Api\\VMS.Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "VMS.Api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAAADgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-24T21:45:00.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\VMS\\VMS.Api\\VMS.Api\\Program.cs",
+              "RelativeDocumentMoniker": "VMS.Api\\Program.cs",
+              "ToolTip": "D:\\VMS\\VMS.Api\\VMS.Api\\Program.cs",
+              "RelativeToolTip": "VMS.Api\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-24T20:58:04.206Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VendorsController.cs",
+              "DocumentMoniker": "D:\\VMS\\VMS.Api\\VMS.Api\\Controllers\\VendorsController.cs",
+              "RelativeDocumentMoniker": "VMS.Api\\Controllers\\VendorsController.cs",
+              "ToolTip": "D:\\VMS\\VMS.Api\\VMS.Api\\Controllers\\VendorsController.cs",
+              "RelativeToolTip": "VMS.Api\\Controllers\\VendorsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-24T21:29:24.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "VendorCreateDto.cs",
+              "DocumentMoniker": "D:\\VMS\\VMS.Api\\VMS.Api\\DTOs\\VendorCreateDto.cs",
+              "RelativeDocumentMoniker": "VMS.Api\\DTOs\\VendorCreateDto.cs",
+              "ToolTip": "D:\\VMS\\VMS.Api\\VMS.Api\\DTOs\\VendorCreateDto.cs",
+              "RelativeToolTip": "VMS.Api\\DTOs\\VendorCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T10:43:42.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "D:\\VMS\\VMS.Api\\VMS.Api\\DTOs\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "VMS.Api\\DTOs\\LoginRequest.cs",
+              "ToolTip": "D:\\VMS\\VMS.Api\\VMS.Api\\DTOs\\LoginRequest.cs",
+              "RelativeToolTip": "VMS.Api\\DTOs\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T09:59:29.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Vendor.cs",
+              "DocumentMoniker": "D:\\VMS\\VMS.Api\\VMS.Api\\Models\\Vendor.cs",
+              "RelativeDocumentMoniker": "VMS.Api\\Models\\Vendor.cs",
+              "ToolTip": "D:\\VMS\\VMS.Api\\VMS.Api\\Models\\Vendor.cs",
+              "RelativeToolTip": "VMS.Api\\Models\\Vendor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-24T20:45:17.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\VMS\\VMS.Api\\VMS.Api\\Models\\User.cs",
+              "RelativeDocumentMoniker": "VMS.Api\\Models\\User.cs",
+              "ToolTip": "D:\\VMS\\VMS.Api\\VMS.Api\\Models\\User.cs",
+              "RelativeToolTip": "VMS.Api\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-24T21:39:53.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\VMS\\VMS.Api\\VMS.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "VMS.Api\\appsettings.json",
+              "ToolTip": "D:\\VMS\\VMS.Api\\VMS.Api\\appsettings.json",
+              "RelativeToolTip": "VMS.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-24T20:57:26.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20260126104638_AddVendorTable.cs",
+              "DocumentMoniker": "D:\\VMS\\VMS.Api\\VMS.Api\\Migrations\\20260126104638_AddVendorTable.cs",
+              "RelativeDocumentMoniker": "VMS.Api\\Migrations\\20260126104638_AddVendorTable.cs",
+              "ToolTip": "D:\\VMS\\VMS.Api\\VMS.Api\\Migrations\\20260126104638_AddVendorTable.cs",
+              "RelativeToolTip": "VMS.Api\\Migrations\\20260126104638_AddVendorTable.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAowB8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T10:46:39.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "README.md",
+              "DocumentMoniker": "D:\\VMS\\vms.client\\README.md",
+              "RelativeDocumentMoniker": "..\\vms.client\\README.md",
+              "ToolTip": "D:\\VMS\\vms.client\\README.md",
+              "RelativeToolTip": "..\\vms.client\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-01-26T22:04:25.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DbSeeder.cs",
+              "DocumentMoniker": "D:\\VMS\\VMS.Api\\VMS.Api\\Data\\DbSeeder.cs",
+              "RelativeDocumentMoniker": "VMS.Api\\Data\\DbSeeder.cs",
+              "ToolTip": "D:\\VMS\\VMS.Api\\VMS.Api\\Data\\DbSeeder.cs",
+              "RelativeToolTip": "VMS.Api\\Data\\DbSeeder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T10:04:11.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "VMS.Api.csproj",
+              "DocumentMoniker": "D:\\VMS\\VMS.Api\\VMS.Api\\VMS.Api.csproj",
+              "RelativeDocumentMoniker": "VMS.Api\\VMS.Api.csproj",
+              "ToolTip": "D:\\VMS\\VMS.Api\\VMS.Api\\VMS.Api.csproj",
+              "RelativeToolTip": "VMS.Api\\VMS.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-25T09:43:43.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PasswordService.cs",
+              "DocumentMoniker": "D:\\VMS\\VMS.Api\\VMS.Api\\Services\\PasswordService.cs",
+              "RelativeDocumentMoniker": "VMS.Api\\Services\\PasswordService.cs",
+              "ToolTip": "D:\\VMS\\VMS.Api\\VMS.Api\\Services\\PasswordService.cs",
+              "RelativeToolTip": "VMS.Api\\Services\\PasswordService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T10:01:56.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20260124205904_InitialCreate.cs",
+              "DocumentMoniker": "D:\\VMS\\VMS.Api\\VMS.Api\\Migrations\\20260124205904_InitialCreate.cs",
+              "RelativeDocumentMoniker": "VMS.Api\\Migrations\\20260124205904_InitialCreate.cs",
+              "ToolTip": "D:\\VMS\\VMS.Api\\VMS.Api\\Migrations\\20260124205904_InitialCreate.cs",
+              "RelativeToolTip": "VMS.Api\\Migrations\\20260124205904_InitialCreate.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-24T20:59:05.029Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

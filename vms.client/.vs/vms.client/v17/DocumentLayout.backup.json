@@ -1,0 +1,283 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VMS\\vms.client\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{30480ABC-EFE2-AA7E-6EB9-DE33923B9C41}|vms.client.esproj|d:\\vms\\vms.client\\src\\pages\\vendors.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{30480ABC-EFE2-AA7E-6EB9-DE33923B9C41}|vms.client.esproj|solutionrelative:src\\pages\\vendors.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30480ABC-EFE2-AA7E-6EB9-DE33923B9C41}|vms.client.esproj|d:\\vms\\vms.client\\src\\component\\vendorlist.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{30480ABC-EFE2-AA7E-6EB9-DE33923B9C41}|vms.client.esproj|solutionrelative:src\\component\\vendorlist.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30480ABC-EFE2-AA7E-6EB9-DE33923B9C41}|vms.client.esproj|d:\\vms\\vms.client\\src\\component\\vendorlist.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{30480ABC-EFE2-AA7E-6EB9-DE33923B9C41}|vms.client.esproj|solutionrelative:src\\component\\vendorlist.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30480ABC-EFE2-AA7E-6EB9-DE33923B9C41}|vms.client.esproj|d:\\vms\\vms.client\\src\\component\\vendorform.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{30480ABC-EFE2-AA7E-6EB9-DE33923B9C41}|vms.client.esproj|solutionrelative:src\\component\\vendorform.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30480ABC-EFE2-AA7E-6EB9-DE33923B9C41}|vms.client.esproj|d:\\vms\\vms.client\\src\\pages\\vendors.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{30480ABC-EFE2-AA7E-6EB9-DE33923B9C41}|vms.client.esproj|solutionrelative:src\\pages\\vendors.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30480ABC-EFE2-AA7E-6EB9-DE33923B9C41}|vms.client.esproj|d:\\vms\\vms.client\\src\\component\\vendorform.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{30480ABC-EFE2-AA7E-6EB9-DE33923B9C41}|vms.client.esproj|solutionrelative:src\\component\\vendorform.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30480ABC-EFE2-AA7E-6EB9-DE33923B9C41}|vms.client.esproj|d:\\vms\\vms.client\\src\\api\\vendorapi.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{30480ABC-EFE2-AA7E-6EB9-DE33923B9C41}|vms.client.esproj|solutionrelative:src\\api\\vendorapi.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30480ABC-EFE2-AA7E-6EB9-DE33923B9C41}|vms.client.esproj|d:\\vms\\vms.client\\src\\services\\api.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{30480ABC-EFE2-AA7E-6EB9-DE33923B9C41}|vms.client.esproj|solutionrelative:src\\services\\api.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30480ABC-EFE2-AA7E-6EB9-DE33923B9C41}|vms.client.esproj|d:\\vms\\vms.client\\src\\pages\\login.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{30480ABC-EFE2-AA7E-6EB9-DE33923B9C41}|vms.client.esproj|solutionrelative:src\\pages\\login.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30480ABC-EFE2-AA7E-6EB9-DE33923B9C41}|vms.client.esproj|d:\\vms\\vms.client\\src\\services\\service.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{30480ABC-EFE2-AA7E-6EB9-DE33923B9C41}|vms.client.esproj|solutionrelative:src\\services\\service.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30480ABC-EFE2-AA7E-6EB9-DE33923B9C41}|vms.client.esproj|d:\\vms\\vms.client\\vite.config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{30480ABC-EFE2-AA7E-6EB9-DE33923B9C41}|vms.client.esproj|solutionrelative:vite.config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30480ABC-EFE2-AA7E-6EB9-DE33923B9C41}|vms.client.esproj|d:\\vms\\vms.client\\src\\component\\protectedroute.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{30480ABC-EFE2-AA7E-6EB9-DE33923B9C41}|vms.client.esproj|solutionrelative:src\\component\\protectedroute.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30480ABC-EFE2-AA7E-6EB9-DE33923B9C41}|vms.client.esproj|d:\\vms\\vms.client\\src\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{30480ABC-EFE2-AA7E-6EB9-DE33923B9C41}|vms.client.esproj|solutionrelative:src\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30480ABC-EFE2-AA7E-6EB9-DE33923B9C41}|vms.client.esproj|d:\\vms\\vms.client\\src\\pages\\login.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{30480ABC-EFE2-AA7E-6EB9-DE33923B9C41}|vms.client.esproj|solutionrelative:src\\pages\\login.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30480ABC-EFE2-AA7E-6EB9-DE33923B9C41}|vms.client.esproj|d:\\vms\\vms.client\\src\\app.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{30480ABC-EFE2-AA7E-6EB9-DE33923B9C41}|vms.client.esproj|solutionrelative:src\\app.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30480ABC-EFE2-AA7E-6EB9-DE33923B9C41}|vms.client.esproj|d:\\vms\\vms.client\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{30480ABC-EFE2-AA7E-6EB9-DE33923B9C41}|vms.client.esproj|solutionrelative:index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "VendorForm.jsx",
+              "DocumentMoniker": "D:\\VMS\\vms.client\\src\\component\\VendorForm.jsx",
+              "RelativeDocumentMoniker": "src\\component\\VendorForm.jsx",
+              "ToolTip": "D:\\VMS\\vms.client\\src\\component\\VendorForm.jsx",
+              "RelativeToolTip": "src\\component\\VendorForm.jsx",
+              "ViewState": "AgIAADUAAAAAAAAAAAAQwFsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-01-26T10:59:16.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Vendors.jsx",
+              "DocumentMoniker": "D:\\VMS\\vms.client\\src\\pages\\Vendors.jsx",
+              "RelativeDocumentMoniker": "src\\pages\\Vendors.jsx",
+              "ToolTip": "D:\\VMS\\vms.client\\src\\pages\\Vendors.jsx",
+              "RelativeToolTip": "src\\pages\\Vendors.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-01-25T17:12:21.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VendorList.css",
+              "DocumentMoniker": "D:\\VMS\\vms.client\\src\\component\\VendorList.css",
+              "RelativeDocumentMoniker": "src\\component\\VendorList.css",
+              "ToolTip": "D:\\VMS\\vms.client\\src\\component\\VendorList.css",
+              "RelativeToolTip": "src\\component\\VendorList.css",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-26T11:23:34.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VendorList.jsx",
+              "DocumentMoniker": "D:\\VMS\\vms.client\\src\\component\\VendorList.jsx",
+              "RelativeDocumentMoniker": "src\\component\\VendorList.jsx",
+              "ToolTip": "D:\\VMS\\vms.client\\src\\component\\VendorList.jsx",
+              "RelativeToolTip": "src\\component\\VendorList.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-01-26T11:00:36.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Vendors.css",
+              "DocumentMoniker": "D:\\VMS\\vms.client\\src\\pages\\Vendors.css",
+              "RelativeDocumentMoniker": "src\\pages\\Vendors.css",
+              "ToolTip": "D:\\VMS\\vms.client\\src\\pages\\Vendors.css",
+              "RelativeToolTip": "src\\pages\\Vendors.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-26T11:21:31.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "VendorForm.css",
+              "DocumentMoniker": "D:\\VMS\\vms.client\\src\\component\\VendorForm.css",
+              "RelativeDocumentMoniker": "src\\component\\VendorForm.css",
+              "ToolTip": "D:\\VMS\\vms.client\\src\\component\\VendorForm.css",
+              "RelativeToolTip": "src\\component\\VendorForm.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-26T11:22:19.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "vendorApi.js",
+              "DocumentMoniker": "D:\\VMS\\vms.client\\src\\api\\vendorApi.js",
+              "RelativeDocumentMoniker": "src\\api\\vendorApi.js",
+              "ToolTip": "D:\\VMS\\vms.client\\src\\api\\vendorApi.js",
+              "RelativeToolTip": "src\\api\\vendorApi.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-01-26T11:02:36.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "api.js",
+              "DocumentMoniker": "D:\\VMS\\vms.client\\src\\services\\api.js",
+              "RelativeDocumentMoniker": "src\\services\\api.js",
+              "ToolTip": "D:\\VMS\\vms.client\\src\\services\\api.js",
+              "RelativeToolTip": "src\\services\\api.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-01-26T10:10:57.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Login.jsx",
+              "DocumentMoniker": "D:\\VMS\\vms.client\\src\\pages\\Login.jsx",
+              "RelativeDocumentMoniker": "src\\pages\\Login.jsx",
+              "ToolTip": "D:\\VMS\\vms.client\\src\\pages\\Login.jsx",
+              "RelativeToolTip": "src\\pages\\Login.jsx",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwAEAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-01-25T17:08:47.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "service.js",
+              "DocumentMoniker": "D:\\VMS\\vms.client\\src\\services\\service.js",
+              "RelativeDocumentMoniker": "src\\services\\service.js",
+              "ToolTip": "D:\\VMS\\vms.client\\src\\services\\service.js",
+              "RelativeToolTip": "src\\services\\service.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-01-25T17:17:19.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "vite.config.js",
+              "DocumentMoniker": "D:\\VMS\\vms.client\\vite.config.js",
+              "RelativeDocumentMoniker": "vite.config.js",
+              "ToolTip": "D:\\VMS\\vms.client\\vite.config.js",
+              "RelativeToolTip": "vite.config.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-01-25T18:52:43.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProtectedRoute.jsx",
+              "DocumentMoniker": "D:\\VMS\\vms.client\\src\\component\\ProtectedRoute.jsx",
+              "RelativeDocumentMoniker": "src\\component\\ProtectedRoute.jsx",
+              "ToolTip": "D:\\VMS\\vms.client\\src\\component\\ProtectedRoute.jsx",
+              "RelativeToolTip": "src\\component\\ProtectedRoute.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-01-26T10:25:54.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "index.css",
+              "DocumentMoniker": "D:\\VMS\\vms.client\\src\\index.css",
+              "RelativeDocumentMoniker": "src\\index.css",
+              "ToolTip": "D:\\VMS\\vms.client\\src\\index.css",
+              "RelativeToolTip": "src\\index.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-26T11:18:39.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Login.css",
+              "DocumentMoniker": "D:\\VMS\\vms.client\\src\\pages\\Login.css",
+              "RelativeDocumentMoniker": "src\\pages\\Login.css",
+              "ToolTip": "D:\\VMS\\vms.client\\src\\pages\\Login.css",
+              "RelativeToolTip": "src\\pages\\Login.css",
+              "ViewState": "AgIAABIAAAAAAAAAAAAQwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-26T11:20:44.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "App.jsx",
+              "DocumentMoniker": "D:\\VMS\\vms.client\\src\\App.jsx",
+              "RelativeDocumentMoniker": "src\\App.jsx",
+              "ToolTip": "D:\\VMS\\vms.client\\src\\App.jsx",
+              "RelativeToolTip": "src\\App.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-01-25T17:11:22.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "index.html",
+              "DocumentMoniker": "D:\\VMS\\vms.client\\index.html",
+              "RelativeDocumentMoniker": "index.html",
+              "ToolTip": "D:\\VMS\\vms.client\\index.html",
+              "RelativeToolTip": "index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-01-26T09:49:57.339Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

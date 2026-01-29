@@ -1,0 +1,15 @@
+* {
+    box-sizing: border-box;
+    font-family: "Gill Sans", sans-serif;
+}
+
+body {
+    margin: 0;
+    background: #f2fdf7;
+    color: #000;
+}
+
+button {
+    cursor: pointer;
+    font-weight: 600;
+}

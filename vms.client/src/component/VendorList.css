@@ -1,0 +1,34 @@
+.vendor-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+    .vendor-table th,
+    .vendor-table td {
+        padding: 14px;
+        border-bottom: 1px solid #e5efe9;
+        align-content:center;
+    }
+
+    .vendor-table th {
+        background: #1daa61c7;
+        color: #000;
+        text-align: left;
+    }
+
+    .vendor-table tr:hover {
+        background: #f1fff7;
+    }
+
+    .vendor-table button {
+        background: #1daa61c7;
+        color: #000;
+        border: none;
+        padding: 9px 13px;
+        border-radius: 4px;
+
+    }

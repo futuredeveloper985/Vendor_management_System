@@ -1,0 +1,37 @@
+.vendor-form {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+    .vendor-form h3 {
+        margin-bottom: 20px;
+        font-family:'Gill Sans', sans-serif;
+    }
+
+    .vendor-form input {
+        padding: 10px;
+        margin-right: 10px;
+        margin-bottom: 10px;
+        border: 1px solid #cfd8d3;
+        border-radius: 5px;
+    }
+
+        .vendor-form input:focus {
+            outline: none;
+            border-color: #1daa61c7;
+        }
+
+    .vendor-form button {
+        padding: 10px 16px;
+        background: #1daa61c7;
+        color: #000;
+        border: none;
+        border-radius: 5px;
+    }
+
+        .vendor-form button:hover {
+            filter: brightness(0.95);
+        }
